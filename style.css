@@ -1,0 +1,121 @@
+:root {
+    --bg-primary: #F6F7F8;
+    --card-bg: #FFFFFF;
+    --text-main: #07263E;
+    --text-muted: #707070;
+    --accent-purple: #7E6BC9;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-main);
+    margin: 0;
+    padding: 20px;
+}
+
+.dashboard-container {
+    display: grid;
+    grid-template-columns: 280px 1fr 320px;
+    gap: 24px;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+/* Common Layout Elements */
+.sidebar, .main-content, .profile-sidebar > div {
+    background: var(--card-bg);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.patient-item.active {
+    background-color: #D8FCF7;
+    border-radius: 8px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.patient-item img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+}
+
+/* Chart Canvas Sizing */
+.chart-section {
+    background: #F4F0FA;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.chart-container {
+    position: relative;
+    height: 300px;
+    width: 100%;
+}
+
+/* Diagnostic Metrics Grid */
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.card {
+    padding: 16px;
+    border-radius: 12px;
+}
+.respiratory { background-color: #E0F3FA; }
+.temperature { background-color: #FFE6E9; }
+.heart-rate { background-color: #FFE6F1; }
+
+.metric-value {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+/* Right Sidebar Profiles */
+.profile-card {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+#profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 12px;
+}
+
+.info-list {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.info-item {
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.lab-list {
+    list-style: none;
+    padding: 0;
+}
+
+.lab-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 8px;
+    border-radius: 4px;
+}
+
+.lab-list li:hover {
+    background-color: var(--bg-primary);
+}
+

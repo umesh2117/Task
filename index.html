@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Dashboard - Skills Test</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Chart.js CDN for the Blood Pressure Graph -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        
+        <!-- LEFT COLUMN: Static Sidebar (No logic needed per instructions) -->
+        <aside class="sidebar">
+            <div class="logo">👑 TechCare</div>
+            <nav class="patient-list">
+                <div class="patient-item active">
+                    <img src="https://fedskillstest.coalitiontechnologies.workers.dev/images/jessica.png" alt="Jessica">
+                    <div>
+                        <h4>Jessica Taylor</h4>
+                        <p>Female, 28</p>
+                    </div>
+                </div>
+                <!-- Static placeholders to fulfill visual design matching without extra logic -->
+                <div class="patient-item"><p>Other Patients (Static)</p></div>
+            </nav>
+        </aside>
+
+        <!-- MIDDLE COLUMN: Core Diagnosis History & Metrics -->
+        <main class="main-content">
+            <header class="top-bar">
+                <h2>Diagnosis History</h2>
+            </header>
+
+            <!-- Chart Section -->
+            <section class="chart-section">
+                <div class="chart-container">
+                    <canvas id="bpChart"></canvas>
+                </div>
+            </section>
+
+            <!-- Diagnostic Cards (Dynamic Values) -->
+            <section class="metrics-grid">
+                <div class="card respiratory">
+                    <h3>Respiratory Rate</h3>
+                    <p class="metric-value" id="resp-rate">-- bpm</p>
+                    <span class="status" id="resp-status">--</span>
+                </div>
+                <div class="card temperature">
+                    <h3>Temperature</h3>
+                    <p class="metric-value" id="temp">-- °F</p>
+                    <span class="status" id="temp-status">--</span>
+                </div>
+                <div class="card heart-rate">
+                    <h3>Heart Rate</h3>
+                    <p class="metric-value" id="heart">-- bpm</p>
+                    <span class="status" id="heart-status">--</span>
+                </div>
+            </section>
+        </main>
+
+        <!-- RIGHT COLUMN: Detailed Profile & Lab Results -->
+        <aside class="profile-sidebar">
+            <div class="profile-card">
+                <img id="profile-pic" src="" alt="Jessica Taylor">
+                <h2 id="profile-name">Loading...</h2>
+                
+                <div class="info-list">
+                    <div class="info-item"><strong>Date of Birth:</strong> <span id="dob">--</span></div>
+                    <div class="info-item"><strong>Gender:</strong> <span id="gender">--</span></div>
+                    <div class="info-item"><strong>Phone:</strong> <span id="phone">--</span></div>
+                    <div class="info-item"><strong>Emergency Contact:</strong> <span id="emergency">--</span></div>
+                    <div class="info-item"><strong>Insurance:</strong> <span id="insurance">--</span></div>
+                </div>
+            </div>
+
+            <div class="labs-card">
+                <h3>Lab Results</h3>
+                <ul id="lab-list" class="lab-list">
+                    <!-- Dynamic lab rows insert here -->
+                </ul>
+            </div>
+        </aside>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
